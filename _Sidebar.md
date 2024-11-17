@@ -7,4 +7,5 @@
 ### 회의록
 
 ### 스크럼
+- [1주차(화)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1029(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
