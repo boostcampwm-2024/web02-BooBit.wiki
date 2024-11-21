@@ -18,7 +18,7 @@
 - [3주차(화)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1112(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3주차(수)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1113(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3주차(목)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1114(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- 4주차(월)
+- [4주차(월)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1118(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [4주차(화)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/1119(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 4주차(수)
 - 4주차(목)
