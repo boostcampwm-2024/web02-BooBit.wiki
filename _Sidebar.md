@@ -9,6 +9,7 @@
 ## 📜 BooBit 기술로그
 <details>
 <summary>기술노트</summary>
+
 <details>
 <summary>FE</summary>
 - [추가해주세요]()
