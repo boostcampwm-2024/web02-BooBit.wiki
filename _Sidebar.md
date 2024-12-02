@@ -1,12 +1,13 @@
-**기획**
-- [프로젝트 소개](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
-- [팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
-- [그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
-- [브랜치 전략](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [커밋 컨벤션](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [코드 컨벤션]()
+## 기획
 
-## 📜 BooBit 기술로그
+- [⭐️ 프로젝트 소개](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
+- [📝 팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
+- [🤝 그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
+- [🌵 브랜치 전략](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [✨ 커밋 컨벤션](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📜 코드 컨벤션]()
+
+## BooBit 기술로그
 <details>
 <summary>기술노트</summary>
 
@@ -30,7 +31,7 @@
 </details>
 
 
-## 📆 회의록
+## 프로젝트 여정
 <details><summary>1주차</summary></details>
 <details><summary>2주차</summary></details>
 <details><summary>3주차</summary></details>
@@ -38,7 +39,7 @@
 <details><summary>5주차</summary></details>
 <details><summary>6주차</summary></details>
 
-## 📀 아카이브
+## 아카이브
 - [🗓️ 데일리 스크럼](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [📚 주간 회고](https://www.figma.com/board/YvRdtmDyvNW42ZXkv0R2EC/%ED%9A%8C%EA%B3%A0%EB%A1%9D?node-id=0-1&t=E43RDb8oMOqm0yfd-1)
 
