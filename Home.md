@@ -1,10 +1,10 @@
 <div align="center">
 <h1> BooBit </h1>
 
-<img width="800" src="https://i.ibb.co/tQ2LKy3/Boo-Bit-logo-ver-1-1.png">
+<img width="600" src="https://i.ibb.co/tQ2LKy3/Boo-Bit-logo-ver-1-1.png">
 
 1초에 최대 6만 건의 거래 요청을 처리하는 실시간 트레이딩 서비스 구현을 목표로 합니다.<br/>
-업비트의 월 간 최대 이용 거래 수 15억 (→ 평균 1초에 600건의 거래)<br/>
+우리의 목표치는 업비트의 최다 거래 발생 월 기준, 평균 거래 수의 100배입니다<br/>
 </div>
 
 ## 기술 스택
