@@ -6,8 +6,8 @@
 <br/>
 1초에 최대 6만 건의 거래 요청을 처리하는 실시간 트레이딩 서비스 구현을 목표로 합니다.<br/>
 우리의 목표치는 업비트의 최다 거래 발생 월 기준, 평균 거래 수의 100배입니다<br/><br/>
-<a href="http://boobit.xyz" target="_blank">BooBit 배포 사이트</a>
-</div>
+<a href="http://boobit.xyz" target="_blank">BooBit 배포 사이트</a> &nbsp; <a href="https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa" target="_blank">BooBit 팀노션</a>
+
 
 <br/>
 <br/>
@@ -77,25 +77,27 @@
 ## 🚀 프로젝트 핵심기능
 
 ### 입출금
-* 유저는 원하는 만큼 원화와 코인을 입출금합니다.
-* 입출금 페이지 내역으로 입출금 시간과 금액을 확인합니다.
+유저는 원하는 만큼 원화와 코인을 입출금합니다.<br/>
+입출금 페이지 내역으로 입출금 시간과 금액을 확인합니다.
 
   <br/>
   <img width="800" src="https://github.com/user-attachments/assets/49122bc5-4034-4ce6-90da-b6c658d733ab" />
+<hr/>
 
 ### 실시간 매수, 매도
-- 다른 유저들과 실시간 코인 거래 서비스를 제공합니다.
-- 보유 자산에 따라 수량과 가격을 입력하거나 호가창을 클릭해 가격을 입력할 수 있습니다.
+다른 유저들과 실시간 코인 거래 서비스를 제공합니다.<br/>
+보유 자산에 따라 수량과 가격을 입력하거나 호가창을 클릭해 가격을 입력할 수 있습니다.
 
   <br/>
   <img width="800" src="https://github.com/user-attachments/assets/be210096-64d0-49ae-9cfc-8e4eed1f407b" />
-
+<hr/>
 
 ### 실시간 차트, 호가, 체결 내역
-- 실시간으로 최신 체결 내역들을 나타냅니다.
+실시간으로 최신 차트, 호가, 체결 내역들을 나타냅니다.
 
   <br/>
-  <img width="800" src="https://github.com/user-attachments/assets/371c6398-d9ca-468e-b8a9-d5722dac3175" />
+  <img width="800" src="https://github.com/user-attachments/assets/243841ac-9a78-43fb-a36b-a2247511256d" />
+
 
 
 
@@ -103,7 +105,31 @@
 ...
 
 ## 팀 소개
-...
+
+<div align="center">
+
+| J070 김태래                                   | J100 박경희                                   | J159 유건욱                                   | J229 정지혜                                   |
+|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
+| <div align="center"><img src="https://i.ibb.co/4p52g9Y/AGV-v-Uf-RMFx-Lg-RDBvp-TQrvel9-P71-YR91-Hqh8-Ws-BZll-AJ4pnt-Zlb3-WM62-Sf-Dyk4lg-Gbq97-EXCHw5-Sc0n9v.png" height="150" style="display: block; margin: auto;"></div> | <div align="center"><img src="https://i.ibb.co/XL5JmtT/AGV-v-Uc-Nh-Tl5-JVi-AOEnkm-SGSk-BQKj-H8u-D9l-H3l-HI7-Jo-PAF8-Bo-Vo20-R7-RRXw0-JJUO8a-KSIOnbti-Ti-H04.png" height="150" style="display: block; margin: auto;"></div> | <div align="center"><img src="https://i.ibb.co/vvSHmQT/AGV-v-Uf-D9vfasd5-GAJA9t-WKupae-F992-DKFVpfo-Cc-E-Eh-Udtvn-Ajsd8-Nwr-Has-VMIJw4zt-ai-Jkjuj-WFz-ACnf.png" height="150" style="display: block; margin: auto;"></div> | <div align="center"><img src="https://i.ibb.co/hZtpcD1/AGV-v-Uev-Css-Df-Sko1-Ngb-H-Jv-D-Md-UVL01rj-Krz-KNw0gn-RXfs6-VJolqp-CZDOd-Wk-Tr-Lo-Rg-RPg93-1-Mrs4-M.jpg" height="150" style="display: block; margin: auto;"></div> |
+| <div align="center">BE</div>                | <div align="center">FE</div>                | <div align="center">BE</div>                | <div align="center">BE</div>                |
+| <div align="center">[@TaeraeKim](https://github.com/TaeraeKim)</div> | <div align="center">[@pkh0106](https://github.com/pkh0106)</div> | <div align="center">[@tongticktack](https://github.com/tongticktack)</div> | <div align="center">[@Jeongwisdom](https://github.com/Jeongwisdom)</div> |
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
