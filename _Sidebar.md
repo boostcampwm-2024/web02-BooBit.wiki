@@ -11,18 +11,10 @@
 <details>
 <summary>기술노트</summary>
 
-<details>
-<summary>FE</summary>
-- [추가해주세요]()
-</details>
-
-<details>
-<summary>BE</summary>
 - [gRPC]()
 - [WebSocket]()
 </details>
 
-</details>
 <details>
 <summary>트러블 슈팅</summary>
 
