@@ -1,4 +1,4 @@
-## 📐 기획
+**기획**
 - [프로젝트 소개](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
 - [팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
 - [그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
