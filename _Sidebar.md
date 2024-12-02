@@ -2,21 +2,24 @@
 - [프로젝트 소개](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
 - [팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
 - [그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
-
-## 📜 개발 문서
-<details>
-<summary>개발 문화</summary>
-
 - [브랜치 전략](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [커밋 컨벤션](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드 컨벤션]()
-</details>
+
+## 📜 BooBit 기술로그
 <details>
 <summary>기술노트</summary>
+<details>
+<summary>FE</summary>
+- [추가해주세요]()
+</details>
 
+<details>
+<summary>BE</summary>
 - [gRPC]()
 - [WebSocket]()
-- [추가해주세요]()
+</details>
+
 </details>
 <details>
 <summary>트러블 슈팅</summary>
