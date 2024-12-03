@@ -25,7 +25,7 @@
 - [[FE] queryClient.invalidateQueries가 refetch되지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/queryClient.invalidateQueries%EA%B0%80-refetch%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 
-- [FE] 가로 스크롤 생성 문제
+- [[FE] 가로 스크롤 생성 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EA%B0%80%EB%A1%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%83%9D%EC%84%B1-%EB%AC%B8%EC%A0%9C)
 - [[BE] ALB가 정상적으로 동작하지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BBE%5D-ALB%EA%B0%80-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [[FE] API를 이용한 로그인 상태 확인](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%83%81%ED%83%9C-%ED%99%95%EC%9D%B8)
 - [[FE] CSS 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-CSS-%EB%AC%B8%EC%A0%9C)
