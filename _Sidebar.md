@@ -21,7 +21,8 @@
 - [Express vs Nest](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express-vs-Nest)
 - [Nest](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Nest)
 - [Express](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express)
-- nestjs의 ESLint와 Prettier
+- [nestjs의 ESLint와 Prettier](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestjs%EC%9D%98-ESLint%EC%99%80-Prettier)
+- NKS와 K8S
 </details>
 
 <details>
