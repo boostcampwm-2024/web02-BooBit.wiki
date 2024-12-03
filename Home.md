@@ -21,13 +21,6 @@
 <br/>
 <br/>
 
-## 🏛️ 아키텍처
-<img width="800" src="https://github.com/user-attachments/assets/57afca9e-b804-4b43-869d-6732951c6625" />
-
-
-<br/>
-<br/>
-
 <table align="center">
   <thead>
     <tr style="background-color: #222; color: #fff; text-align: center;">
@@ -86,6 +79,12 @@
     </tr>
   </tbody>
 </table>
+
+## 🏛️ 아키텍처
+<img width="900" src="https://github.com/user-attachments/assets/3ec230b3-778e-4440-bcdd-1a8105232c03" />
+
+
+<br/>
 
 
 <br/>
