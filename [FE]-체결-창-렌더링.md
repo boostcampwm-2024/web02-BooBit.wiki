@@ -35,7 +35,7 @@ https://chatgpt.com/c/674a9b80-207c-800b-910a-b6bac109fadd
 
 1. 디버깅 해본 결과 문제 x
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/28495c90-fb3b-46d8-be02-ea6455ef1fa2/2581b051-4c61-40f0-8923-14ce2186280d/image.png)
+    ![image](https://github.com/user-attachments/assets/64bfa990-239e-464b-85a4-1be8158b006a)
     
 
 화면 이슈가 터졌는데 데이터는 올바르다
