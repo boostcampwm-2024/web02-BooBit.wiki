@@ -10,7 +10,9 @@
 ## BooBit 기술로그
 <details>
 <summary>기술노트</summary>
+
 ### 이거 왜 씀?
+
 - [gRPC]()
 - [WebSocket]()
 
