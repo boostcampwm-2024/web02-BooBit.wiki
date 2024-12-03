@@ -66,6 +66,7 @@
       <td style="padding: 10px; text-align: center; border: 1px solid #444;">
         <img src="https://img.shields.io/badge/Naver%20Cloud%20Platform-03C75A?style=for-the-badge&logo=Naver&logoColor=white">
         <img src="https://img.shields.io/badge/kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
+        <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
       </td>
     </tr>
     <tr>
