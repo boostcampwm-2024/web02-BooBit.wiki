@@ -34,9 +34,8 @@
 - [sourceBuild 시작트리거 발생시키기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/sourceBuild-%EC%8B%9C%EC%9E%91%ED%8A%B8%EB%A6%AC%EA%B1%B0-%EB%B0%9C%EC%83%9D%EC%8B%9C%ED%82%A4%EA%B8%B0)
 - [FSD 패턴](https://github.com/boostcampwm-2024/web02-BooBit/wiki/FSD-%ED%8C%A8%ED%84%B4)
 - [table 태그로 목록 구현하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/table-%ED%83%9C%EA%B7%B8%EB%A1%9C-%EB%AA%A9%EB%A1%9D-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
-- MSW
-
-
+- [MSW](https://github.com/boostcampwm-2024/web02-BooBit/wiki/MSW)
+- N Cloud를 활용한 마이크로서비스
 
 
 
