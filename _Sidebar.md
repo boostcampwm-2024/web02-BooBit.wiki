@@ -22,7 +22,7 @@
 - [Vite](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Vite)
 - [react-router-dom](https://github.com/boostcampwm-2024/web02-BooBit/wiki/react%E2%80%90router%E2%80%90dom)
 - [Express vs NestJS](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express-vs-NestJS)
-- Sequalize vs TypeORM vs Prisma
+- [Sequalize vs TypeORM vs Prisma](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Sequalize-vs-TypeORM-vs-Prisma)
 
 
 ### 🖋️기술학습노트
