@@ -19,6 +19,7 @@
 <summary>트러블 슈팅</summary>
 
 - [docker-compose로 mongoDB 가용성 높이기]()
+- [tailwindcss에서 동적 클래스 할당하기]()
 - [추가해주세요]()
 </details>
 
