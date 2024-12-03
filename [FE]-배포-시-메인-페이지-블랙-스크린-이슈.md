@@ -20,14 +20,14 @@
 
 - 원인 분석: 웹소켓이 open 되기 전에 클라이언트에서 이벤트 전송
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/28495c90-fb3b-46d8-be02-ea6455ef1fa2/e56fe28c-c306-404b-ac25-44cd1caa13bb/image.png)
+    ![image](https://github.com/user-attachments/assets/ec20a31a-c6ae-4b28-a402-b2c014298fdd)
     
 
 ---
 
 ## ✨ 해결 방법
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/28495c90-fb3b-46d8-be02-ea6455ef1fa2/0cb24c83-9a68-476a-a833-34f722fc02e7/image.png)
+![image](https://github.com/user-attachments/assets/6034d0f1-9b58-49bc-8a3d-7f11a4e58f17)
 
 소켓 `open` 이벤트 후 메시지 전송.
 
