@@ -24,7 +24,7 @@
 - [[FE] focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/focus%EA%B0%80-%ED%99%9C%EC%84%B1%ED%99%94%EB%90%9C-input%EC%97%90%EC%84%9C-enter%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-submit-event%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 
-
+- [BE] 생성한 Docker image에서 서비스 비정상 동작
 - [[BE] sourceBuild에서 docker 빌드 에러](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BBE%5D-sourceBuild%EC%97%90%EC%84%9C-docker-%EB%B9%8C%EB%93%9C-%EC%97%90%EB%9F%AC)
 - [[BE] git action 원격 실행 accessToken 권한문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BBE%5D-git-action-%EC%9B%90%EA%B2%A9-%EC%8B%A4%ED%96%89-accessToken-%EA%B6%8C%ED%95%9C%EB%AC%B8%EC%A0%9C)
 - [[FE] queryClient.invalidateQueries가 refetch되지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/queryClient.invalidateQueries%EA%B0%80-refetch%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
