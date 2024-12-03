@@ -80,14 +80,13 @@
   </tbody>
 </table>
 
+<br/>
+<br/>
+
 ## 🏛️ 아키텍처
 <img width="900" src="https://github.com/user-attachments/assets/3ec230b3-778e-4440-bcdd-1a8105232c03" />
 
 
-<br/>
-
-
-<br/>
 <br/>
 <br/>
 
