@@ -77,14 +77,53 @@
 
 
 ## 프로젝트 여정
-<details><summary>1주차</summary></details>
-<details><summary>2주차</summary></details>
-<details><summary>3주차</summary></details>
-<details><summary>4주차</summary></details>
-<details><summary>5주차</summary></details>
-<details><summary>6주차</summary></details>
+<details>
+<summary>1주차</summary>
 
+- [10.27 킥오프](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.27-%ED%82%A5%EC%98%A4%ED%94%84)
+- [10.28 기획 회의](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.28-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [10.28 멘토님과 킥오프](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.28-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC-%ED%82%A5%EC%98%A4%ED%94%84)
+- [10.31 JWT와 Cookie의 Session Id](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.31-JWT%EC%99%80-Cookie%EC%9D%98-Session-Id)
+- [10.31 기획 공유 자료 준비](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.31-%EA%B8%B0%ED%9A%8D-%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C-%EC%A4%80%EB%B9%84)
+- [10.31 시장가 주문과 로그인](https://github.com/boostcampwm-2024/web02-BooBit/wiki/10.31-%EC%8B%9C%EC%9E%A5%EA%B0%80-%EC%A3%BC%EB%AC%B8%EA%B3%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [11.01 1주차 그룹 멘토링](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.01-1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A9%98%ED%86%A0%EB%A7%81)
+
+</details>
+<details>
+<summary>2주차</summary>
+
+- [11.04 2주차 주간 계획 수립](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.04-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD)
+- [11.04 벡엔드 공동개발 환경설정](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.04-%EB%B2%A1%EC%97%94%EB%93%9C-%EA%B3%B5%EB%8F%99%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
+- [11.05 인프라와 아키텍처](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.05-%EC%9D%B8%ED%94%84%EB%9D%BC%EC%99%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+</details>
+<details>
+<summary>3주차</summary>
+
+- [11.11 버전 일치화](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.11-%EB%B2%84%EC%A0%84-%EC%9D%BC%EC%B9%98%ED%99%94)
+- [11.14 3주차 발표 준비](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.14-3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84)
+- [11.15 3주차 그룹 멘토링](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.15-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A9%98%ED%86%A0%EB%A7%81)
+
+</details>
+<details>
+<summary>4주차</summary>
+
+- [11.18 웹소켓 규격](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.18-%EC%9B%B9%EC%86%8C%EC%BC%93-%EA%B7%9C%EA%B2%A9)
+- [11.21 4주차 발표준비](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.21-4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%A4%80%EB%B9%84)
+- [11.21 체결 로직](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.21-%EC%B2%B4%EA%B2%B0-%EB%A1%9C%EC%A7%81)
+- [11.22 중간점검 앞으로의 계획](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.22-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80-%EC%95%9E%EC%9C%BC%EB%A1%9C%EC%9D%98-%EA%B3%84%ED%9A%8D)
+</details>
+<details>
+<summary>5주차</summary>
+
+- [11.28 5주차 그룹 멘토링](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.28-5%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [11.28 최종 발표 자료](https://github.com/boostcampwm-2024/web02-BooBit/wiki/11.28-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
+</details>
+<details>
+<summary>6주차</summary>
+
+- [12.02 서버 접속하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/12.02-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
 - [성능 테스트](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+</details>
 
 ## 아카이브
 - [🗓️ 데일리 스크럼](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
