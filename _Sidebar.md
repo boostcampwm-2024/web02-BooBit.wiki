@@ -22,7 +22,8 @@
 - [Nest](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Nest)
 - [Express](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express)
 - [nestjs의 ESLint와 Prettier](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestjs%EC%9D%98-ESLint%EC%99%80-Prettier)
-- NKS와 K8S
+- [NKS와 K8S](https://github.com/boostcampwm-2024/web02-BooBit/wiki/NKS%EC%99%80-K8S)
+- 빌드 및 배포 과정
 </details>
 
 <details>
