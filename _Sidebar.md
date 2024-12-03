@@ -11,12 +11,12 @@
 <details>
 <summary>기술노트</summary>
 
-### 이거 왜 씀?
+### 🤔이거 왜 씀?
 
 - [gRPC]()
 - [WebSocket]()
 
-### 기술학습노트
+### 🖋️기술학습노트
 
 </details>
 
