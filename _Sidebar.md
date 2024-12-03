@@ -31,7 +31,7 @@
 - [[BE] ALB가 정상적으로 동작하지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BBE%5D-ALB%EA%B0%80-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [[FE] API를 이용한 로그인 상태 확인](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%83%81%ED%83%9C-%ED%99%95%EC%9D%B8)
 - [[FE] CSS 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-CSS-%EB%AC%B8%EC%A0%9C)
-- [[BE] docker-compose로 mongoDB 가용성 높이기]()
+- [[BE] docker-compose로 mongoDB 가용성 높이기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BBE%5D-docker%E2%80%90compose%EB%A1%9C-MongoDB-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 - [[FE] 차트 초기 데이터 설정](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EC%B0%A8%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95)
 - [[FE] 메인페이지를 켜두면 느려지는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC-%EC%BC%9C%EB%91%90%EB%A9%B4-%EB%8A%90%EB%A0%A4%EC%A7%80%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [[FE] 주문창의 매수 가능 금액이 계속 변경되는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EC%A3%BC%EB%AC%B8%EC%B0%BD%EC%9D%98-%EB%A7%A4%EC%88%98-%EA%B0%80%EB%8A%A5-%EA%B8%88%EC%95%A1%EC%9D%B4-%EA%B3%84%EC%86%8D-%EB%B3%80%EA%B2%BD%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
