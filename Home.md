@@ -135,7 +135,8 @@ INIT 이벤트가 처리되지 않은 문제는, useEffect를 사용해 <br/>
 useInfiniteQuery와 Intersection Observer API를 사용해 무한 스크롤을 구현해 <br/>
 데이터를 자동으로 로드하고 페이지 성능을 개선할 수 있었습니다.<br/>
 이를 통해 사용자 경험을 크게 향상시켰습니다.<br/>
-
+<br/>
+<br/>
 ### BE
 #### ✨ [gRPC](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestJs-&-gRPC)
 gRPC(Google Remote Procedure Call)는 <br/>
