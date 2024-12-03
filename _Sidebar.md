@@ -75,6 +75,10 @@
 - [[FE] 체결 창 렌더링](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EC%B2%B4%EA%B2%B0-%EC%B0%BD-%EB%A0%8C%EB%8D%94%EB%A7%81)
 </details>
 
+<details>
+<summary>성능 테스트</summary>
+- [성능 테스트](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+</details?
 
 ## 프로젝트 여정
 <details>
