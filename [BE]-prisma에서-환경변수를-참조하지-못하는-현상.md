@@ -19,3 +19,18 @@
 - ConfigModule을 통해 .env 파일을 Load
 - 모든 서비스에서 공용으로 Load하게 될 PrismaModule 에서 .env를 Load할 수 있도록 개선
 - + 실제 서비스에서는 .env파일을 통해 환경변수를 로드하지 않음 (개발 환경에서 사용)
+```jsx
+@Global()
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      envFilePath: '.env',
+      isGlobal: true,
+    }),
+  ],
+  providers: [PrismaService],
+  exports: [PrismaService],
+})
+export class PrismaModule {}
+
+```
