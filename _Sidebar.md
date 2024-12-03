@@ -30,7 +30,8 @@
 - [tanstack-query](https://github.com/boostcampwm-2024/web02-BooBit/wiki/tanstack%E2%80%90query)
 - [docker-compose 명령어 정리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/docker%E2%80%90compose-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
 - [docker 명령어 정리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/docker-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
-- 무한 스크롤 구현하기
+- [무한 스크롤 구현하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+- sourceBuild 시작트리거 발생시키기
 
 
 
