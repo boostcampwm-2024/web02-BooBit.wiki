@@ -83,6 +83,7 @@
 <details><summary>4주차</summary></details>
 <details><summary>5주차</summary></details>
 <details><summary>6주차</summary></details>
+- 성능 테스트
 
 ## 아카이브
 - [🗓️ 데일리 스크럼](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
