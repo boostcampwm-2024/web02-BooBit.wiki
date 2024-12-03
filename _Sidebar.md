@@ -13,7 +13,7 @@
 
 ### 🤔이거 왜 씀?
 
-- gRPC
+- [gRPC](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestJs-&-gRPC)
 - [WebSocket](https://github.com/boostcampwm-2024/web02-BooBit/wiki/WebSocket)
 - [React](https://github.com/boostcampwm-2024/web02-BooBit/wiki/React)
 - [tailwindCSS](https://github.com/boostcampwm-2024/web02-BooBit/wiki/tailwindCSS)
