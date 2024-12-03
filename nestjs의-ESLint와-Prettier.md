@@ -1,135 +1,112 @@
 # Recommand Rules
 
-## 타입 검사가 필요한 규칙
+<details>
+<summary><b>타입 검사가 필요한 규칙</b></summary>
 
 ### @typescript-eslint/await-thenable
-
-- Promise가 아닌 값에 대해 await 사용을 방지합니다.
+- Promise가 아닌 값에 대해 `await` 사용을 방지합니다.
 - 잘못된 비동기 작업 사용을 예방합니다.
 
 ### @typescript-eslint/no-floating-promises
-
 - Promise 반환값을 적절히 처리하도록 강제합니다.
-- await, .catch(), 또는 Promise 체이닝이 필요합니다.
+- `await`, `.catch()`, 또는 Promise 체이닝이 필요합니다.
 
 ### @typescript-eslint/no-for-in-array
-
-- Array에 대해 for-in 루프 사용을 금지합니다.
-- 대신 for-of나 Array 메서드 사용을 권장합니다.
+- Array에 대해 `for-in` 루프 사용을 금지합니다.
+- 대신 `for-of`나 Array 메서드 사용을 권장합니다.
 
 ### @typescript-eslint/no-misused-promises
-
 - Promise를 조건문에서 잘못 사용하는 것을 방지합니다.
 - Promise 결과값이 아닌 Promise 자체를 조건으로 사용하는 실수를 예방합니다.
 
 ### @typescript-eslint/no-unnecessary-type-assertion
-
 - 불필요한 타입 단언(type assertion)을 제거합니다.
 - 코드의 가독성과 유지보수성을 향상시킵니다.
 
 ### @typescript-eslint/no-unsafe-argument
-
-- any 타입의 값을 함수 인자로 전달하는 것을 방지합니다.
+- `any` 타입의 값을 함수 인자로 전달하는 것을 방지합니다.
 
 ### @typescript-eslint/no-unsafe-assignment
-
-- any 타입 값의 할당을 방지합니다.
+- `any` 타입 값의 할당을 방지합니다.
 
 ### @typescript-eslint/no-unsafe-call
-
-- any 타입의 값을 함수처럼 호출하는 것을 방지합니다.
+- `any` 타입의 값을 함수처럼 호출하는 것을 방지합니다.
 
 ### @typescript-eslint/no-unsafe-member-access
-
-- any 타입 값의 속성에 접근하는 것을 방지합니다.
+- `any` 타입 값의 속성에 접근하는 것을 방지합니다.
 
 ### @typescript-eslint/no-unsafe-return
-
-- any 타입의 값을 반환하는 것을 방지합니다.
+- `any` 타입의 값을 반환하는 것을 방지합니다.
 
 ### @typescript-eslint/restrict-plus-operands
-
-- 
-    - 연산자 사용 시 피연산자의 타입을 제한합니다.
+- 연산자 사용 시 피연산자의 타입을 제한합니다.
 - 의도치 않은 타입 변환을 방지합니다.
 
 ### @typescript-eslint/restrict-template-expressions
-
 - 템플릿 리터럴에서 사용되는 값의 타입을 제한합니다.
 
 ### @typescript-eslint/unbound-method
-
 - 클래스 메서드를 참조할 때 바인딩 문제를 방지합니다.
 
-## 문법 검사 규칙
+</details>
+
+<details>
+<summary><b>문법 검사 규칙</b></summary>
 
 ### @typescript-eslint/adjacent-overload-signatures
-
 - 오버로드된 멤버들을 함께 그룹화하도록 합니다.
 
 ### @typescript-eslint/ban-ts-comment
-
-- 특정 TS 주석(// @ts-ignore 등)의 사용을 제한합니다.
+- 특정 TS 주석(`// @ts-ignore` 등)의 사용을 제한합니다.
 
 ### @typescript-eslint/ban-types
-
-- 특정 타입 사용을 금지합니다(예: Object, Function).
+- 특정 타입 사용을 금지합니다(`Object`, `Function` 등).
 - 대신 더 구체적인 타입 사용을 권장합니다.
 
 ### @typescript-eslint/no-array-constructor
-
 - Array 생성자를 사용한 배열 생성을 제한합니다.
 - 배열 리터럴 사용을 권장합니다.
 
 ### @typescript-eslint/no-empty-interface
-
 - 빈 인터페이스 선언을 방지합니다.
 
 ### @typescript-eslint/no-explicit-any
-
-- any 타입의 명시적 사용을 방지합니다.
+- `any` 타입의 명시적 사용을 방지합니다.
 
 ### @typescript-eslint/no-extra-non-null-assertion
-
-- 불필요한 이중 non-null 단언(!!)을 방지합니다.
+- 불필요한 이중 non-null 단언(`!!`)을 방지합니다.
 
 ### @typescript-eslint/no-inferrable-types
-
 - 쉽게 추론 가능한 타입의 명시적 선언을 방지합니다.
 
 ### @typescript-eslint/no-misused-new
-
-- new와 constructor를 잘못 사용하는 것을 방지합니다.
+- `new`와 `constructor`를 잘못 사용하는 것을 방지합니다.
 
 ### @typescript-eslint/no-namespace
-
-- namespace와 module 문법 사용을 제한합니다.
+- `namespace`와 `module` 문법 사용을 제한합니다.
 - ES modules 사용을 권장합니다.
 
 ### @typescript-eslint/no-non-null-asserted-optional-chain
-
 - 옵셔널 체이닝 후 non-null 단언 사용을 방지합니다.
 
 ### @typescript-eslint/no-this-alias
-
-- this의 별칭 생성을 제한합니다.
+- `this`의 별칭 생성을 제한합니다.
 
 ### @typescript-eslint/no-var-requires
-
-- require 문을 이용한 임포트를 방지합니다.
-- import 문 사용을 권장합니다.
+- `require` 문을 이용한 임포트를 방지합니다.
+- `import` 문 사용을 권장합니다.
 
 ### @typescript-eslint/prefer-as-const
-
-- 리터럴 타입에서 as const 사용을 권장합니다.
+- 리터럴 타입에서 `as const` 사용을 권장합니다.
 
 ### @typescript-eslint/prefer-namespace-keyword
-
-- module 키워드 대신 namespace 사용을 권장합니다.
+- `module` 키워드 대신 `namespace` 사용을 권장합니다.
 
 ### @typescript-eslint/triple-slash-reference
-
 - 트리플 슬래시 디렉티브 사용을 제한합니다.
+
+</details>
+
 
 # How to use
 
