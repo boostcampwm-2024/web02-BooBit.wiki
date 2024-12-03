@@ -23,8 +23,8 @@
 - [[FE] eslint 에러 해결하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/eslint-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [[FE] focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/focus%EA%B0%80-%ED%99%9C%EC%84%B1%ED%99%94%EB%90%9C-input%EC%97%90%EC%84%9C-enter%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-submit-event%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [[FE] queryClient.invalidateQueries가 refetch되지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/queryClient.invalidateQueries%EA%B0%80-refetch%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-- [FE]
-- [FE] 배포 시 메인 페이지 블랙 스크린 이슈
+- [FE] 주문창의 매수 가능 금액이 계속 변경되는 문제
+- [[FE] 배포 시 메인 페이지 블랙 스크린 이슈](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B8%94%EB%9E%99-%EC%8A%A4%ED%81%AC%EB%A6%B0-%EC%9D%B4%EC%8A%88)
 - [[FE] 체결 창 렌더링](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EC%B2%B4%EA%B2%B0-%EC%B0%BD-%EB%A0%8C%EB%8D%94%EB%A7%81)
 - [추가해주세요]()
 </details>
