@@ -21,7 +21,8 @@
 - [docker-compose로 mongoDB 가용성 높이기]()
 - [[FE] tailwindcss에서 동적 클래스 할당하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/tailwindcss%EC%97%90%EC%84%9C-%EB%8F%99%EC%A0%81-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%95%A0%EB%8B%B9%ED%95%98%EA%B8%B0)
 - [[FE] eslint 에러 해결하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/eslint-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
-- [FE] focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제
+- [[FE] focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/focus%EA%B0%80-%ED%99%9C%EC%84%B1%ED%99%94%EB%90%9C-input%EC%97%90%EC%84%9C-enter%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-submit-event%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+- [FE] queryClient.invalidateQueries가 refetch되지 않는 문제
 - [추가해주세요]()
 </details>
 
