@@ -21,7 +21,14 @@
 <br/>
 <br/>
 
-<table align="center"; style="width: 100%; border-collapse: collapse;">
+## 🏛️ 아키텍처
+<img width="800" src="https://github.com/user-attachments/assets/57afca9e-b804-4b43-869d-6732951c6625" />
+
+
+<br/>
+<br/>
+
+<table align="center">
   <thead>
     <tr style="background-color: #222; color: #fff; text-align: center;">
       <th style="padding: 10px; border: 1px solid #444;">Category</th>
@@ -137,23 +144,16 @@ gRPC(Google Remote Procedure Call)는 <br/>
 마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
 REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
 
-#### ✨ [k8s]()
-gRPC(Google Remote Procedure Call)는 <br/>
-마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
-REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
+#### ✨ [k8s](https://github.com/boostcampwm-2024/web02-BooBit/wiki/CI&CD)
+Git Action을 이용하여 변경 사항을 확인하여 <br/>
+빌드가 필요한 서비스들만 새롭게 빌드하여 <br/>
+배포할 수 있는 시스템을 구축하는 경험을 하였습니다. <br/>
+변경사항 모니터링은 Git Action을, 빌드 자동화 및 이미지 업로드 자동화는 <br/>
+NCloud의 SourceBuild를, <br/>
+배포는 Kubernetes를 사용하였습니다. <br/>
 
 #### ✨ [부하 테스트]()
-gRPC(Google Remote Procedure Call)는 <br/>
-마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
-REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
-
-<br/>
-<br/>
-
-
-## 🏛️ 아키텍처
-![아키텍쳐_다이어그램](https://github.com/user-attachments/assets/57afca9e-b804-4b43-869d-6732951c6625)
-
+안정적인 실시간 기능 테스트를 하고자 <br/>
 
 <br/>
 <br/>
