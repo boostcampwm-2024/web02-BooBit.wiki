@@ -1,6 +1,6 @@
 ## 기획
 
-- [⭐️ 프로젝트 개요](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
+- [⭐️ 프로젝트 개요](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 - [📝 팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
 - [🤝 그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
 - [🌵 브랜치 전략](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
