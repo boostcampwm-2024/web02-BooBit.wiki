@@ -6,7 +6,7 @@
 <br/>
 1초에 최대 6만 건의 거래 요청을 처리하는 실시간 트레이딩 서비스 구현을 목표로 합니다.<br/>
 목표치는 업비트의 최다 거래 발생 월 기준, 평균 거래 수의 100배입니다<br/><br/>
-<a href="http://boobit.xyz" target="_blank">BooBit 배포 사이트</a> &nbsp; <a href="https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa" target="_blank">BooBit 팀노션</a>
+<a href="http://boobit.xyz" target="_blank">BooBit 배포 사이트</a> &nbsp; | &nbsp; <a href="https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa" target="_blank">BooBit 팀노션</a> &nbsp; | &nbsp; <a href="https://www.figma.com/design/uGXntDeHArsGszcZTNuqOR/%EB%94%94%EC%9E%90%EC%9D%B8?node-id=1-2&node-type=canvas" target="_blank">BooBit 팀피그마</a>
 
 
 <br/>
