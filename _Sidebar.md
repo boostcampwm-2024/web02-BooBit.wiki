@@ -1,6 +1,6 @@
 ## 기획
 
-- [⭐️ 프로젝트 소개](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
+- [⭐️ 프로젝트 개요](https://github.com/boostcampwm-2024/web02-BooBit/wiki)
 - [📝 팀 노션](https://www.notion.so/BooBit-12b9186d993c8066b075d3a17d26cafa)
 - [🤝 그라운드 룰](https://www.notion.so/12d9186d993c8076a77bd71ee8871563)
 - [🌵 브랜치 전략](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
@@ -22,8 +22,7 @@
 - [Nest](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Nest)
 - [Express](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express)
 - [nestjs의 ESLint와 Prettier](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestjs%EC%9D%98-ESLint%EC%99%80-Prettier)
-- [NKS와 K8S](https://github.com/boostcampwm-2024/web02-BooBit/wiki/NKS%EC%99%80-K8S)
-- 빌드 및 배포 과정
+- NKS와 K8S
 </details>
 
 <details>
