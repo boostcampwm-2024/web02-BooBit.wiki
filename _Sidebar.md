@@ -35,8 +35,8 @@
 - [FSD 패턴](https://github.com/boostcampwm-2024/web02-BooBit/wiki/FSD-%ED%8C%A8%ED%84%B4)
 - [table 태그로 목록 구현하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/table-%ED%83%9C%EA%B7%B8%EB%A1%9C-%EB%AA%A9%EB%A1%9D-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [MSW](https://github.com/boostcampwm-2024/web02-BooBit/wiki/MSW)
-- N Cloud를 활용한 마이크로서비스
-
+- [N Cloud를 활용한 마이크로서비스](https://github.com/boostcampwm-2024/web02-BooBit/wiki/N-Cloud%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%84%9C%EB%B9%84%EC%8A%A4)
+- [FE] toLocaleString 을 이용하자
 
 
 
