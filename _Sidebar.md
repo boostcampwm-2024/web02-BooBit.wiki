@@ -26,7 +26,9 @@
 - [샤딩, 레플리카 (데이터 관리)](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%83%A4%EB%94%A9,-%EB%A0%88%ED%94%8C%EB%A6%AC%EC%B9%B4-(%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC))
 - [차트 라이브러리 찾아보기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EC%B0%A8%ED%8A%B8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%B0%BE%EC%95%84%EB%B3%B4%EA%B8%B0)
 - [Prisma gerate와 migrate의 역할](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Prisma-gerate%EC%99%80-migrate%EC%9D%98-%EC%97%AD%ED%95%A0)
-- Git Project를 이용한 Backlog 관리
+- [Git Project를 이용한 Backlog 관리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Git-Project%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-Backlog-%EA%B4%80%EB%A6%AC)
+- tanstack-query
+
 </details>
 
 <details>
