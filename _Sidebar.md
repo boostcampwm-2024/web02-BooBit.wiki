@@ -28,7 +28,9 @@
 - [Prisma gerate와 migrate의 역할](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Prisma-gerate%EC%99%80-migrate%EC%9D%98-%EC%97%AD%ED%95%A0)
 - [Git Project를 이용한 Backlog 관리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Git-Project%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-Backlog-%EA%B4%80%EB%A6%AC)
 - [tanstack-query](https://github.com/boostcampwm-2024/web02-BooBit/wiki/tanstack%E2%80%90query)
-- docker-compose 명령어 정리
+- [docker-compose 명령어 정리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/docker%E2%80%90compose-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
+- docker 명령어 정리
+
 </details>
 
 <details>
