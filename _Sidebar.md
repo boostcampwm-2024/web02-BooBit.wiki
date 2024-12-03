@@ -22,7 +22,8 @@
 - [Nest](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Nest)
 - [Express](https://github.com/boostcampwm-2024/web02-BooBit/wiki/Express)
 - [nestjs의 ESLint와 Prettier](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestjs%EC%9D%98-ESLint%EC%99%80-Prettier)
-- NKS와 K8S
+- [NKS와 K8S](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%B9%8C%EB%93%9C-%EB%B0%8F-%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95)
+- 샤딩, 레플리카 (데이터 관리)
 </details>
 
 <details>
