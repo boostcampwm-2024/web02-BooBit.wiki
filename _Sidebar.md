@@ -23,7 +23,7 @@
 - [[FE] eslint 에러 해결하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/eslint-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [[FE] focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/focus%EA%B0%80-%ED%99%9C%EC%84%B1%ED%99%94%EB%90%9C-input%EC%97%90%EC%84%9C-enter%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-submit-event%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 - [[FE] queryClient.invalidateQueries가 refetch되지 않는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/queryClient.invalidateQueries%EA%B0%80-refetch%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-- [FE] CSS 문제
+- [[FE] CSS 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-CSS-%EB%AC%B8%EC%A0%9C)
 - [[BE] docker-compose로 mongoDB 가용성 높이기]()
 - [[FE] 차트 초기 데이터 설정](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EC%B0%A8%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95)
 - [[FE] 메인페이지를 켜두면 느려지는 문제](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%5BFE%5D-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC-%EC%BC%9C%EB%91%90%EB%A9%B4-%EB%8A%90%EB%A0%A4%EC%A7%80%EB%8A%94-%EB%AC%B8%EC%A0%9C)
