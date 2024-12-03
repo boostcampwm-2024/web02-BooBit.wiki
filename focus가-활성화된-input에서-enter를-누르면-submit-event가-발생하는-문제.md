@@ -1,6 +1,6 @@
 ## ⚡ 문제가 뭐였나요?
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/28495c90-fb3b-46d8-be02-ea6455ef1fa2/6baaddb9-8ffd-44a5-ba96-fd77ff47047f/c44da971-71c8-4b0f-abfa-310610bc09e8.png)
+![image](https://github.com/user-attachments/assets/14d39761-d395-48ec-9d33-140a2c99aea7)
 
 focus가 활성화된 input에서 enter를 누르면 submit event가 발생하는 문제
 
