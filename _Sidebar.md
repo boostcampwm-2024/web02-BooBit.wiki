@@ -17,6 +17,7 @@
 - [WebSocket](https://github.com/boostcampwm-2024/web02-BooBit/wiki/WebSocket)
 - [React](https://github.com/boostcampwm-2024/web02-BooBit/wiki/React)
 - [tailwindCSS](https://github.com/boostcampwm-2024/web02-BooBit/wiki/tailwindCSS)
+- tanstack-query
 
 ### 🖋️기술학습노트
 - [프로젝트의 아키텍처 란?](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9D%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%9E%80%3F)
