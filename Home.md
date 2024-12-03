@@ -131,6 +131,21 @@ useInfiniteQuery와 Intersection Observer API를 사용해 무한 스크롤을 �
 데이터를 자동으로 로드하고 페이지 성능을 개선할 수 있었습니다.<br/>
 이를 통해 사용자 경험을 크게 향상시켰습니다.<br/>
 
+### BE
+#### ✨ [gRPC](https://github.com/boostcampwm-2024/web02-BooBit/wiki/nestJs-&-gRPC)
+gRPC(Google Remote Procedure Call)는 <br/>
+마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
+REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
+
+#### ✨ [k8s]()
+gRPC(Google Remote Procedure Call)는 <br/>
+마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
+REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
+
+#### ✨ [부하 테스트]()
+gRPC(Google Remote Procedure Call)는 <br/>
+마이크로 서비스 간 바이너리 데이터 통신을 지원하는 프로토콜입니다. <br/>
+REST에 비해 빠르고 타 서비스의 리소스를 로컬 리소스처럼 사용할 수 있습니다. <br/>
 
 <br/>
 <br/>
