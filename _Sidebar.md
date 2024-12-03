@@ -32,7 +32,8 @@
 - [docker 명령어 정리](https://github.com/boostcampwm-2024/web02-BooBit/wiki/docker-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
 - [무한 스크롤 구현하기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [sourceBuild 시작트리거 발생시키기](https://github.com/boostcampwm-2024/web02-BooBit/wiki/sourceBuild-%EC%8B%9C%EC%9E%91%ED%8A%B8%EB%A6%AC%EA%B1%B0-%EB%B0%9C%EC%83%9D%EC%8B%9C%ED%82%A4%EA%B8%B0)
-- FSD 패턴
+- [FSD 패턴](https://github.com/boostcampwm-2024/web02-BooBit/wiki/FSD-%ED%8C%A8%ED%84%B4)
+- table 태그로 목록 구현하기
 
 
 
